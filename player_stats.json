@@ -1,0 +1,15 @@
+{
+    "c2dictionary": true,
+    "data": {
+        "7": "",
+        "8": "",
+        "9": "",
+        "heightmax": 0,
+        "balance": 50,
+        "hat": 0,
+        "rocket": 5,
+        "boost": 10,
+        "cannon": 15,
+        "completed": "false"
+    }
+}
