@@ -1766,6 +1766,11 @@ self.C3_ExpressionFuncs = [
 		},
 		() => "true",
 		() => "completed",
+		p => {
+			const f0 = p._GetNode(0).GetBoundMethod();
+			const n1 = p._GetNode(1);
+			return () => f0(n1.ExpObject());
+		},
 		() => "in",
 		() => "transition_test",
 		p => {
@@ -1942,10 +1947,8 @@ self.C3_ExpressionFuncs = [
 		() => "ru",
 		() => "lang",
 		() => "en",
-		() => "tr",
 		() => "fr",
 		() => "it",
-		() => "pt",
 		() => "de",
 		p => {
 			const n0 = p._GetNode(0);
@@ -2023,11 +2026,14 @@ self.C3_ExpressionFuncs = [
 			return () => n0.ExpInstVar();
 		},
 		() => "freemoney",
+		() => 0.05,
 		() => "erase",
 		p => {
 			const n0 = p._GetNode(0);
 			return () => add(n0.ExpObject("balance"), 300);
 		},
+		() => "adbutton",
+		() => "KPACABA",
 		() => "update_equipment",
 		() => "destoy_equiped",
 		p => {
@@ -2042,6 +2048,12 @@ self.C3_ExpressionFuncs = [
 			const n0 = p._GetNode(0);
 			return () => n0.ExpObject("boost");
 		},
+		() => "ad button",
+		p => {
+			const f0 = p._GetNode(0).GetBoundMethod();
+			return () => Math.round(f0(0, 100));
+		},
+		() => 30,
 		() => "loadpstats_shop",
 		() => "player_stats",
 		() => "check pstats is exists",

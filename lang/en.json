@@ -1,11 +1,6 @@
 {
     "c2dictionary": true,
     "data": {
-        "42": "",
-        "43": "",
-        "44": "",
-        "45": "",
-        "46": "",
         "47": "",
         "48": "",
         "49": "",
@@ -25,7 +20,7 @@
         "forward": "Next!",
         "result_title": "Result",
         "metr": "meters",
-        "newrecord": "Your new highrecord!",
+        "newrecord": "New highrecord!",
         "coins": "Coins",
         "hat1": "Hat",
         "hat2": "Not a bad hat",
@@ -62,6 +57,11 @@
         "intro1": "Our boys deserve gifts!\nBang zoom straight to the moon!!!",
         "outro": "Victory!\n[size=25]You have successfully delivered gifts to the alien warriors!!![/size]",
         "freemoney": "300 coins for watching an ad!    [icon=1]",
-        "leaderboard": "Leaderboard   [icon=0]"
+        "leaderboard": "Leaderboard   [icon=0]",
+        "erase_title": "Do you really want to erase all the data?  You'll have to start over.",
+        "erase_yes": "Erase all",
+        "erase_no": "Cancel",
+        "erase_button": "Erase all data",
+        "continue": ">> Click to continue >>"
     }
 }
