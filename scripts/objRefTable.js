@@ -154,6 +154,9 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.System.Acts.SetLayerInteractive,
 		C3.Plugins.Touch.Cnds.OnTouchObject,
 		C3.Plugins.NinePatch.Cnds.HasTags,
+		C3.Plugins.System.Acts.WaitForPreviousActions,
+		C3.Plugins.Eponesh_GameScore.Acts.LeaderboardOpenScoped,
+		C3.Plugins.NinePatch.Acts.Destroy,
 		C3.Plugins.Text.Acts.Destroy,
 		C3.Plugins.Eponesh_GameScore.Exps.Language,
 		C3.Plugins.AJAX.Acts.RequestFile,
@@ -178,7 +181,6 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.Eponesh_GameScore.Acts.AdsShowFullscreen,
 		C3.Plugins.Eponesh_GameScore.Acts.AdsShowRewarded,
 		C3.Plugins.Eponesh_GameScore.Cnds.OnAdsRewardedReward,
-		C3.Plugins.NinePatch.Acts.Destroy,
 		C3.Plugins.Browser.Acts.ConsoleLog,
 		C3.Plugins.Dictionary.Exps.AsJSON,
 		C3.Plugins.Touch.Cnds.OnTapGesture,
@@ -192,7 +194,6 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.Audio.Acts.SetSilent,
 		C3.Plugins.Browser.Acts.Focus,
 		C3.Plugins.System.Acts.SetFullscreenQuality,
-		C3.Plugins.System.Acts.WaitForPreviousActions,
 		C3.Plugins.LocalStorage.Acts.ClearStorage
 	];
 };
